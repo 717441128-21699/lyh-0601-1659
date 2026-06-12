@@ -1,0 +1,17 @@
+{
+  "name": "teamsync",
+  "version": "1.0.0",
+  "description": "团队任务同步命令行工具，用于每日站会进展整理与团队协作",
+  "bin": {
+    "teamsync": "./bin/teamsync.js"
+  },
+  "main": "./lib/commands.js",
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "license": "MIT"
+}
